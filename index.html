@@ -245,9 +245,9 @@
   function update(){
     ticking=false;
     var r=el.getBoundingClientRect(),vh=window.innerHeight;
-    /* Start: Textanfang bei 90 % der Fensterhöhe; fertig: Textende bei 65 % */
-    var start=vh*0.9,end=vh*0.65;
-    var p=(start-r.top)/((start-end)+r.height);
+    /* Start: Textanfang bei 90 % der Fensterhöhe; fertig: Textmitte in der Fenstermitte */
+    var start=vh*0.9,doneTop=vh/2-r.height/2;
+    var p=(start-r.top)/Math.max(1,start-doneTop);
     p=Math.max(0,Math.min(1,p));
     var n=Math.round(p*words.length);
     for(var i=0;i<words.length;i++)words[i].classList.toggle('is-on',i<n);
