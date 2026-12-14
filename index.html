@@ -245,7 +245,8 @@
   function update(){
     ticking=false;
     var r=el.getBoundingClientRect(),vh=window.innerHeight;
-    var start=vh*0.85,end=vh*0.35;
+    /* Start: Textanfang bei 90 % der Fensterhöhe; fertig: Textende bei 65 % */
+    var start=vh*0.9,end=vh*0.65;
     var p=(start-r.top)/((start-end)+r.height);
     p=Math.max(0,Math.min(1,p));
     var n=Math.round(p*words.length);
