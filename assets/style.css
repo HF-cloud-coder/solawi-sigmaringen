@@ -132,6 +132,10 @@ p{margin:0}
 /* ---------- Statement ---------- */
 .statement .mo-wh__text{font-family:var(--display);font-weight:700;font-size:var(--t-h2);line-height:1.16;max-width:960px;color:var(--ink);margin:0}
 .statement .mo-wh__text strong{color:var(--accent);font-weight:inherit}
+/* Wörter blenden beim Scrollen nacheinander ein */
+.mo-wh__text .w{opacity:.4;transition:opacity .35s ease}
+.mo-wh__text .w.is-on{opacity:1}
+@media (prefers-reduced-motion:reduce){.mo-wh__text .w{opacity:1;transition:none}}
 .statement .kicker{font-size:19px;font-weight:500;color:var(--erde);font-family:var(--text)}
 .about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 48px;margin-top:56px;font-size:19px;line-height:1.55}
 .team{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:16px 64px;margin-top:56px;font-size:18px}

@@ -222,5 +222,40 @@
   if(c){c.addEventListener('click',function(){var t=c.getAttribute('data-copy');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){c.textContent='IBAN kopiert';setTimeout(function(){c.textContent='IBAN kopieren';},2000);}).catch(function(){});});}
 })();
 </script>
+<script>
+/* Langer Text unten: Wörter werden beim Scrollen nacheinander kräftig */
+(function(){
+  var el=document.querySelector('.mo-wh__text');
+  if(!el||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  function wrap(node){
+    Array.prototype.slice.call(node.childNodes).forEach(function(n){
+      if(n.nodeType===3){
+        var frag=document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(function(part){
+          if(!part)return;
+          if(/^\s+$/.test(part)){frag.appendChild(document.createTextNode(part));return;}
+          var s=document.createElement('span');s.className='w';s.textContent=part;frag.appendChild(s);
+        });
+        n.parentNode.replaceChild(frag,n);
+      }else if(n.nodeType===1){wrap(n);}
+    });
+  }
+  wrap(el);
+  var words=el.querySelectorAll('.w'),ticking=false;
+  function update(){
+    ticking=false;
+    var r=el.getBoundingClientRect(),vh=window.innerHeight;
+    var start=vh*0.85,end=vh*0.35;
+    var p=(start-r.top)/((start-end)+r.height);
+    p=Math.max(0,Math.min(1,p));
+    var n=Math.round(p*words.length);
+    for(var i=0;i<words.length;i++)words[i].classList.toggle('is-on',i<n);
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(update);}}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  update();
+})();
+</script>
 </body>
 </html>
