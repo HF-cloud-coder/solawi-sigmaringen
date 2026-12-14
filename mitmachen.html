@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solawi Sigmaringen – Mitmachen und Kontakt</title>
+<meta name="description" content="Mitglied werden, vorbeischauen oder Kontakt aufnehmen: So machst du bei der Solawi Sigmaringen mit.">
+<meta name="theme-color" content="#184d33">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/paquito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div style="font-family: 'Pally', system-ui, sans-serif; color: #fbf5e6; background: #184d33">
+<header class="nav nav--dark">
+  <div class="wrap nav__bar">
+    <a class="nav__logo" href="index.html" aria-label="Solawi Sigmaringen, Startseite"><img src="assets/img/logo.png" alt="Solawi-Sigmaringen" width="241" height="52"></a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+    <ul class="nav__links" id="menu">
+      <li><a href="index.html#so">So geht's</a></li>
+      <li><a href="index.html#mitmachen">Termine</a></li>
+      <li><a href="unterstuetzen.html">Unterstützen</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+      <li><a class="btn btn--small btn--dark" href="#mitglied">Mitglied werden</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero g-orange" aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__grid">
+      <div class="hero__text">
+        <p class="kicker">Mach mit – werde Teil unseres Gemeinschaftsackers!</p>
+        <div class="hero__main">
+          <h1 id="hero-h">Komm<br><span class="hl">dazu.</span></h1>
+          <p class="lead" style="max-width: 34ch">Du hast Lust auf knackiges Gemüse, frische Luft, Erde an den Händen und eine herzliche Gemeinschaft?</p>
+          <div class="actions">
+            <a class="btn btn--dark" href="#mitglied">Mitglied werden</a>
+            <a class="link" href="#kontakt">Erst mal eine Frage</a>
+          </div>
+        </div>
+      </div>
+      <figure class="hero__photo">
+        <img src="assets/img/sauerkraut.jpg" alt="Zwei Kinder schneiden Kraut bei der Sauerkraut-Aktion">
+      </figure>
+    </div></div>
+  </section>
+
+  <section class="section welcome g-gruen" id="willkommen" aria-labelledby="willkommen-h">
+    <div class="wrap">
+      <div class="head" style="align-items: flex-end">
+        <h2 id="willkommen-h">Herzlich<br><span class="hl">willkommen.</span></h2>
+        <p class="lead" style="max-width: 44ch; margin: 0">Ob du regelmäßig mitgärtnern, im Hintergrund organisieren, deinen Ernteanteil genießen oder einfach eine gute Sache ideell unterstützen möchtest: Bei uns bist du herzlich willkommen!</p>
+      </div>
+      <div class="plans plans--two">
+        <div class="card">
+          <h3>Vorbeischauen &amp; Kennenlernen</h3>
+          <p>Besuch uns direkt am Acker in der Alten Jungnauer Straße 1 und komm zu einem unserer nächsten Mitmach-Samstage.</p>
+          <div class="actions">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Alte+Jungnauer+Stra%C3%9Fe+1+Sigmaringen">Weg zum Acker</a>
+            <a class="link" href="index.html#mitmachen">Termine ansehen</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Mitglied werden &amp; Ernte teilen</h3>
+          <p>Hier findest du alles zu Mitgliedschaft, freien Ernteanteilen, Terminen und aktuellen Aktionen.</p>
+          <div class="actions">
+            <a class="btn" href="#mitglied">Mitglied werden</a>
+            <a class="link" href="unterstuetzen.html">Beiträge und Ernteanteile</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g-creme" id="mitglied" aria-labelledby="mitglied-h">
+    <div class="wrap split">
+      <div class="split__text">
+        <div>
+          <h2 id="mitglied-h">Mitglied<br><span class="hl">werden.</span></h2>
+          <ul class="chips" aria-label="Was dazugehört" style="margin-top: 36px">
+            <li>Mit Gemüseanteil</li><li>Oder ohne Gemüse</li><li>Familien: eine Person anmelden</li>
+          </ul>
+        </div>
+        <p class="lead" style="max-width: 34ch">Den Gemüseanteil vergeben wir in der jährlichen Bieterrunde. <a class="link" style="min-height: 0" href="unterstuetzen.html">So geht sie</a></p>
+      </div>
+      <div class="split__media card g-gruen" style="height: auto; overflow: visible">
+        <form class="form" action="mailto:mitglied@solawi-sigmaringen.example" method="post" enctype="text/plain">
+          <div class="form__row">
+            <div class="field"><label for="m-name">Vor- und Nachname</label><input id="m-name" name="Name" autocomplete="name" required></div>
+            <div class="field"><label for="m-mail">E-Mail</label><input id="m-mail" name="E-Mail" type="email" autocomplete="email" required></div>
+          </div>
+          <div class="form__row">
+            <div class="field"><label for="m-ort">Wohnort</label><input id="m-ort" name="Wohnort" autocomplete="address-level2" required></div>
+            <div class="field"><label for="m-pers">Personen im Haushalt</label><input id="m-pers" name="Personen" inputmode="numeric"></div>
+          </div>
+          <div class="form__row">
+            <div class="field"><label for="m-art">Mitgliedschaft</label><select id="m-art" name="Mitgliedschaft"><option>Mit Gemüseanteil</option><option>Ohne Gemüse</option></select></div>
+            <div class="field"><label for="m-start">Ab wann</label><input id="m-start" name="Eintritt" placeholder="z. B. März 2027"></div>
+          </div>
+          <button class="btn" type="submit">Mitglied werden</button>
+          <p class="form__note">Der Vorstand meldet sich per E-Mail mit Satzung und Antrag.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g-limette" id="kontakt" aria-labelledby="kontakt-h">
+    <div class="wrap">
+      <div class="head"><h2 id="kontakt-h">Bleib in<br><span class="hl">Kontakt.</span></h2></div>
+      <div class="plans plans--two">
+        <div class="card" id="newsletter">
+          <h3>Neues vom Acker</h3>
+          <p style="margin: 10px 0 24px">Termine und Ernte-News per Newsletter.</p>
+          <form class="form" action="mailto:newsletter@solawi-sigmaringen.example" method="post" enctype="text/plain">
+            <div class="field"><label for="n-name">Vorname</label><input id="n-name" name="Name" autocomplete="given-name"></div>
+            <div class="field"><label for="n-mail">E-Mail</label><input id="n-mail" name="E-Mail" type="email" autocomplete="email" required></div>
+            <button class="btn" type="submit">Newsletter abonnieren</button>
+          </form>
+        </div>
+        <div class="card">
+          <h3>Schreib uns</h3>
+          <p style="margin: 10px 0 24px">Fragen zum Acker, zur Bieterrunde oder zu Spenden.</p>
+          <form class="form" action="mailto:info@solawi-sigmaringen.example" method="post" enctype="text/plain">
+            <div class="form__row">
+              <div class="field"><label for="k-name">Name</label><input id="k-name" name="Name" autocomplete="name" required></div>
+              <div class="field"><label for="k-mail">E-Mail</label><input id="k-mail" name="E-Mail" type="email" autocomplete="email" required></div>
+            </div>
+            <div class="field"><label for="k-text">Nachricht</label><textarea id="k-text" name="Nachricht" required></textarea></div>
+            <button class="btn" type="submit">Nachricht senden</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing g-gruen" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__call split">
+      <div class="split__text" style="justify-content: center">
+        <h2 id="close-h">Lieber<br><span class="hl">spenden?</span></h2>
+        <div class="actions">
+          <a class="btn" href="unterstuetzen.html">Beiträge und Spenden</a>
+          <a class="link" href="index.html">Zur Startseite</a>
+        </div>
+      </div>
+      <figure class="split__media photo"><img src="assets/img/gemuese.jpg" alt="Frisch geerntetes Gemüse: Schwarzkohl, Lauch, Rettich und Kohlrabi"></figure>
+    </div>
+    <div>
+      <div class="footer__bar">
+        <img src="assets/img/logo.png" alt="Solawi-Sigmaringen" width="185" height="40">
+        <ul class="footer__links">
+          <li><a href="#kontakt">Kontakt</a></li>
+          <li><a href="https://www.instagram.com/solawi_sigmaringen/">Instagram</a></li>
+          <li><a href="https://solawi-sigmaringen.de/impressum/">Impressum</a></li>
+          <li><a href="https://solawi-sigmaringen.de/datenschutzerklaerung/">Datenschutz</a></li>
+        </ul>
+      </div>
+      <p class="credits">Fotos: Solawi Sigmaringen</p>
+    </div>
+  </div>
+</footer>
+</div>
+<script>
+(function(){
+  var nav=document.querySelector('.nav'),btn=document.querySelector('.nav__toggle');
+  if(nav&&btn){btn.addEventListener('click',function(){var o=nav.classList.toggle('is-open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'Schließen':'Menü';});
+    nav.querySelectorAll('.nav__links a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('is-open');btn.setAttribute('aria-expanded','false');btn.textContent='Menü';});});}
+  var c=document.querySelector('[data-copy]');
+  if(c){c.addEventListener('click',function(){var t=c.getAttribute('data-copy');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){c.textContent='IBAN kopiert';setTimeout(function(){c.textContent='IBAN kopieren';},2000);}).catch(function(){});});}
+})();
+</script>
+</body>
+</html>
